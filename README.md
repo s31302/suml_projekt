@@ -21,6 +21,8 @@ Regresja liniowa, Random Forest i oba warianty XGBoost korzystają z tych samych
 
 `airbnb_price_model.pkl` oraz `airbnb_train.csv` w google drive (ze wzgledu na wielkosc) -> https://drive.google.com/drive/u/0/folders/1sAYIrRYvIIAzBHzRSFXEY_8CqgRNsVDB
 
+Zakładka „Szacuj cenę” korzysta z osobnego modelu dla nowych ofert: nie wymaga współrzędnych ani danych z opinii. Na testowych ofertach bez opinii uzyskał MAE 102,82 i MAPE 38,46%, więc wynik należy traktować orientacyjnie.
+
 ## Dane
 
 Lokalnie notebook szuka pliku `data/airbnb_train.csv`, a następnie `airbnb_train.csv` obok notebooka. W Colab może go też odczytać z Google Drive.
@@ -53,6 +55,14 @@ Lokalnie notebook szuka pliku `data/airbnb_train.csv`, a następnie `airbnb_trai
    ```bash
    jupyter notebook suml.ipynb
    ```
+
+   Interfejs analityczny uruchom poleceniem:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+   Aplikacja automatycznie wykrywa lokalny `airbnb_train.csv` do analizy oraz `airbnb_price_model.pkl` do szacowania ceny.
 
 ### Google Colab
 
