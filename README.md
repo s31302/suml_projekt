@@ -1,4 +1,4 @@
-# Analiza cen ofert Airbnb
+# [Analiza cen ofert Airbnb](https://sumlprojekt-hhkxqlc6ddkrzy2kfa83ii.streamlit.app/)
 
 Projekt analizuje dane ofert Airbnb i buduje modele regresji przewidujące cenę noclegu na podstawie cech mieszkania, lokalizacji i informacji o gospodarzu.
 
